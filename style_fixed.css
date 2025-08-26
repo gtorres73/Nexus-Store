@@ -23,7 +23,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    z-index: 3;
+    z-index: 12;
 }
 
 .logo {
@@ -40,9 +40,14 @@ header nav ul {
 }
 
 header nav ul li {
-    cursor: pointer;
     position: relative;
+}
+
+header nav ul li a {
+    display: block;
     padding: 5px 0;
+    color: #fff;
+    text-decoration: none;
 }
 
 header nav ul li::after {
@@ -117,7 +122,8 @@ header nav ul li:hover::after {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto;
-    z-index: 6; /* Garante que o item ativo fique sobre as setas */
+    z-index: 6;
+    /* Garante que o item ativo fique sobre as setas */
 }
 
 .product-img {
@@ -157,7 +163,8 @@ header nav ul li:hover::after {
 }
 
 .item.active .content {
-    z-index: 10; /* Garante que o conteúdo ativo fique acima */
+    z-index: 10;
+    /* Garante que o conteúdo ativo fique acima */
 }
 
 .product-tag {
@@ -223,11 +230,14 @@ header nav ul li:hover::after {
 .item.active .btn {
     opacity: 1;
     transform: translateX(0);
-    pointer-events: auto; /* Garante que o botão seja clicável */
-    z-index: 11; /* Garante que o botão fique acima de outros elementos */
+    pointer-events: auto;
+    /* Garante que o botão seja clicável */
+    z-index: 11;
+    /* Garante que o botão fique acima de outros elementos */
 }
 
-.btn:hover, a.btn:hover {
+.btn:hover,
+a.btn:hover {
     background: linear-gradient(183deg, rgba(178, 96, 178, 1), rgba(94, 61, 84, 1));
     color: white;
 }
@@ -308,7 +318,8 @@ header nav ul li:hover::after {
     width: 100%;
     height: 100%;
     overflow: hidden;
-    z-index: 0; /* Garante que os círculos fiquem atrás de tudo */
+    z-index: 0;
+    /* Garante que os círculos fiquem atrás de tudo */
 }
 
 .circle {
