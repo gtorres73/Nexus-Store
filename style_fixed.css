@@ -113,10 +113,11 @@ header nav ul li:hover::after {
     transition: transform 0.7s ease-in-out, opacity 0.7s ease-in-out;
 }
 
-.active {
+.item.active {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto;
+    z-index: 6; /* Garante que o item ativo fique sobre as setas */
 }
 
 .product-img {
@@ -139,7 +140,7 @@ header nav ul li:hover::after {
     transition-delay: 0.6s;
 }
 
-.active .product-img img {
+.item.active .product-img img {
     opacity: 1;
     transform: translateX(0);
 }
@@ -155,7 +156,7 @@ header nav ul li:hover::after {
     flex-direction: column;
 }
 
-.active .content {
+.item.active .content {
     z-index: 10; /* Garante que o conteúdo ativo fique acima */
 }
 
@@ -179,7 +180,7 @@ header nav ul li:hover::after {
     transition-delay: 0.6s;
 }
 
-.active .product-name {
+.item.active .product-name {
     opacity: 1;
     transform: translateX(0);
 }
@@ -196,7 +197,7 @@ header nav ul li:hover::after {
     transition-delay: 0.6s;
 }
 
-.active .description {
+.item.active .description {
     opacity: 1;
     transform: translateX(0);
 }
@@ -214,20 +215,21 @@ header nav ul li:hover::after {
     z-index: 3;
     transform: translateX(200px);
     opacity: 0;
-    transition: background 0.3s ease, color 0.3s ease, opacity 0.6s ease, transform 0.6s ease;
-    transition-delay: 0.6s;
+    transition: 0.5s ease;
+    text-decoration: none;
+
 }
 
-.active .btn {
+.item.active .btn {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto; /* Garante que o botão seja clicável */
     z-index: 11; /* Garante que o botão fique acima de outros elementos */
 }
 
-.btn:hover {
+.btn:hover, a.btn:hover {
     background: linear-gradient(183deg, rgba(178, 96, 178, 1), rgba(94, 61, 84, 1));
-    color: #fff;
+    color: white;
 }
 
 .arrows {
